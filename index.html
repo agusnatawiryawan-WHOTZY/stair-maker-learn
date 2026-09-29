@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Material Symbols Rounded -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0..1"
+    />
+
+    <title>StairMaker</title>
+
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/makeStair.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+  </head>
+  <body>
+    <div class="containerNavbar">
+      <div class="container__logo">
+        <span class="material-symbols-rounded" id="logoStairMaker">
+          android_cell_dual_5_bar
+        </span>
+        <h4 class="namaBrand">STAIR<span>MAKER</span></h4>
+      </div>
+
+      <nav class="navbarDekstop" id="navbarDekstop">
+        <ul>
+          <li>
+            <button class="btnNavbarDeks" id="greenBtn">
+              <span class="material-symbols-rounded">
+                fiber_manual_record
+              </span>
+              NESTED LOOP
+            </button>
+          </li>
+          <li>
+            <button class="btnNavbarDeks">BUILDER</button>
+          </li>
+          <li>
+            <button class="btnNavbarDeks">HOW IT WORKS</button>
+          </li>
+          <li>
+            <button class="btnNavbarDeks">CHALLENGE</button>
+          </li>
+          <li>
+            <button class="btnNavbarDeks" id="playGroundBtn">
+              PLAY GROUND
+              <span class="material-symbols-rounded"> arrow_outward </span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <button class="btnHambuger" id="hamburgerBtn">
+        <span class="material-symbols-rounded"> dehaze </span>
+      </button>
+
+      <div class="container__navMobile">
+        <button class="btnNavbarDeks" id="greenBtn">
+          <span class="material-symbols-rounded"> fiber_manual_record </span>
+          NESTED LOOP
+        </button>
+        <nav id="navbarMobile">
+          <ul>
+            <li>
+              <button class="btnNavMobile">
+                01 // BUILDER
+                <span class="material-symbols-rounded"> arrow_forward </span>
+              </button>
+            </li>
+            <li>
+              <button class="btnNavMobile">
+                02 // HOW IT WORK
+                <span class="material-symbols-rounded"> arrow_forward </span>
+              </button>
+            </li>
+            <li>
+              <button class="btnNavMobile">
+                03 // CHALLENGE
+                <span class="material-symbols-rounded"> arrow_forward </span>
+              </button>
+            </li>
+            <li>
+              <button class="btnNavMobile" id="playGroundBtn">
+                TRY PLAYGROUND NOW
+                <span class="material-symbols-rounded"> arrow_drop_down </span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <section id="stairMake">
+      <div class="container__judulHead">
+        <div class="container__flexBtnHeadJudul">
+          <button class="btnJudulHead" id="pinkBtnHead">
+            INTERACTIVE PLAYGROUND
+          </button>
+          <button class="btnJudulHead">STATE: READY</button>
+        </div>
+        <div class="content__judulHead">
+          <h3>BUILD YOUR STAIR</h3>
+          <p>
+            Adjust the control parameters below. When you click build,
+            JavaScript dynamically runs a nested loop to calculate and append
+            physical brutalist blocks into the canvas.
+          </p>
+        </div>
+      </div>
+
+      <div class="container__gridStairMaker">
+        <div class="container__inputJumlah">
+          <div class="container__flexInputJumlahSection">
+            <h5 class="numberStats">NUMBER OF STAIRS (N)</h5>
+            <button id="countsStairs">5</button>
+          </div>
+          <div class="container__flexInputJumlahSection">
+            <button type="button" class="sumMinBtnStairs" id="minJumlahStairs">
+              <span class="material-symbols-rounded"> remove </span>
+            </button>
+
+            <input
+              type="number"
+              id="anakTanggaInput"
+              name="anakTanggaInput"
+              min="1"
+              required
+            />
+
+            <button type="button" class="sumMinBtnStairs" id="sumJumlahStairs">
+              <span class="material-symbols-rounded"> add_2 </span>
+            </button>
+          </div>
+          <div class="container__warnaSelect">
+            <div class="container__flexInputJumlahSection">
+              <h5>STAIR COLOR PALETTE</h5>
+              <button id="colorPalette">#FFFF</button>
+            </div>
+
+            <div class="container__flexColorPalette">
+              <button
+                type="button"
+                name="warnaTangga"
+                id="warnaTanggaBiru"
+                value="Biru"
+                class="warnaTanggaBtn"
+              />
+              <button
+                type="button"
+                name="warnaTangga"
+                id="warnaTanggaHijau"
+                value="Hijau"
+                class="warnaTanggaBtn"
+              />
+              <button
+                type="button"
+                name="warnaTangga"
+                id="warnaTanggaUnggu"
+                value="Ungu"
+                class="warnaTanggaBtn"
+              />
+              <button
+                type="button"
+                name="warnaTangga"
+                id="warnaTanggaKuning"
+                value="Kuning"
+                class="warnaTanggaBtn"
+              />
+
+              <button
+                type="button"
+                name="warnaTangga"
+                id="warnaTanggaAbu"
+                value="Abu"
+                class="warnaTanggaBtn"
+                required
+              />
+            </div>
+          </div>
+          <div class="container__alignmentStairs">
+            <h5>STAIR ALIGNMENT</h5>
+            <div class="container__flexInputJumlahSection" id="alignFlex">
+              <button class="alignmentBtn" id="leftAlignmentStair">LEFT</button>
+              <button class="alignmentBtn" id="rightAlignmentStair">
+                RIGHT
+              </button>
+            </div>
+          </div>
+          <div class="container__flexInputJumlahSection" id="flexBtnSubmit">
+            <button type="submit" id="submitTangga" class="btnSubmit">
+              BUILD STAIR
+              <span class="material-symbols-rounded"> arrow_forward </span>
+            </button>
+            <button type="reset" id="resetCanvas" class="btnSubmit">
+              RESET CANVAS
+              <span class="material-symbols-rounded"> restart_alt </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="container__hasilStair">
+          <div class="container__flexBtnHasilStair">
+            <button class="hasilStaiBtn" id="countBlock">
+              <p>OUTER LOOP (ROWS)</p>
+              <h5 class="countRows">4 LEVELS</h5>
+            </button>
+            <button class="hasilStaiBtn" id="countBlock">
+              <p>INNER SUM (TOTAL BLOCKS)</p>
+              <h5 class="countBlock">0 BLOCK</h5>
+            </button>
+          </div>
+
+          <div class="container__tanggaJadi"></div>
+
+          <div class="container__rumusAktif">
+            <p class="contentRumus">
+              <u>ACTIVE ALGORITHM:</u> for (let i = 1; i <=
+              inputAnakTangga.value; i++) { for (let j = 1; j <= i; j++) {}}
+            </p>
+            <button class="statusMaker">RENDERED OK</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer id="footerMenu">
+      <div class="container__headFooter">
+        <div class="container__judulFooter">
+          <div class="judulFooter">
+            <h3 class="judulFooterh3">STAIRMAKER</h3>
+            <h5>Learn loops. Build things.</h5>
+          </div>
+          <button type="button" class="btnTryNowFooter">
+            TRY NOW
+          </button>
+        </div>
+        <p>
+          An open educational coding playground teaching nested loops,
+          computational geometry, and discrete mathematics through tactile
+          neubrutalist UI.
+        </p>
+        <div class="container__flexMenuBahasa">
+          <button
+            type="button"
+            class="btnBahasaPemrogramana"
+            id="htmlBahasaBtn"
+          >
+            PURE HTML
+          </button>
+          <button type="button" class="btnBahasaPemrogramana" id="cssBahasaBtn">
+            CSS
+          </button>
+          <button type="button" class="btnBahasaPemrogramana" id="jsBahasaBtn">
+            VANILLA JS
+          </button>
+        </div>
+      </div>
+      <div class="container__bottomFooter">
+        <div class="flexBtmFooter">
+          <p>Made for learning programming & creative algorithmic thinking.</p>
+          <p>NO FRAMEWORKS // PURE DOM</p>
+        </div>
+        <p>STAIRMAKER // NESTED_LOOP_PLAYGROUND © 2025</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

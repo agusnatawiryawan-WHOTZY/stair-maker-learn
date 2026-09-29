@@ -1,0 +1,211 @@
+#stairMake{
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    padding:2rem 1rem ;
+    padding-top: 5.8rem;
+}
+
+.container__gridStairMaker{
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: .8rem;
+}
+.container__inputJumlah{
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    border: var(--border-medium) solid black;
+    box-shadow: var(--shadow-sm);
+    font-family: var(--font-body);
+}
+.container__judulHead{
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+.content__judulHead p{
+    font-size: var(--fs-sm);
+}
+.container__judulHead .container__flexBtnHeadJudul{
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    flex-wrap: wrap;
+}
+.btnJudulHead{
+    font-size: var(--fs-xs);
+    font-weight: 550;
+    padding: .5rem;
+    font-family: var(--font-body);
+    border: 2px solid black;
+}
+#pinkBtnHead{
+     border: var(--border-thick) solid black;
+    box-shadow: var(--shadow-sm);
+    background-color: var(--clr-pink);
+    color: white;
+}
+.container__flexInputJumlahSection{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.container__flexInputJumlahSection h5{
+    letter-spacing: 1.5px;
+}
+#countsStairs{
+    background-color: var(--clr-yellow);
+    border: var(--border-thick) solid black;
+    box-shadow: var(--shadow-xs);
+    width: 2rem;
+    height: 2rem;
+    font-size: var(--fs-md);
+}
+
+.container__flexInputJumlahSection input{
+    width: 70%;
+    padding: .5rem .3rem;
+    background-color: var(--clr-surface-soft);
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.295);
+    text-align: center;
+    font-size: var(--fs-xl);
+    font-family: var(--font-body);
+    font-weight: 550;
+}
+.container__flexInputJumlahSection .sumMinBtnStairs{
+    padding: .5rem;
+    border: var(--border-thick) solid black;
+    box-shadow: var(--shadow-xs);
+    background-color: var( --clr-white);
+    transition: all .3s ease-in-out;
+}
+.container__warnaSelect{
+    display: flex;
+    flex-direction: column;
+    gap: .9rem;
+}
+#colorPalette{
+    background-color: var(--clr-yellow);
+    border: var(--border-medium) solid black;
+    min-width: 5rem;
+    text-align: center;
+}
+.container__flexColorPalette {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    justify-content: center;
+}
+.container__flexColorPalette button{
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: var(--clr-primary-dark);
+    border: var(--border-thick) solid black;
+    box-shadow: var(--shadow-sm);
+    transition: all .3s ease-in-out;
+}
+.container__flexColorPalette button:nth-child(2){
+    background-color: var(--clr-green);
+}
+.container__flexColorPalette button:nth-child(3){
+    background-color: var(--clr-purple);
+}
+.container__flexColorPalette button:nth-child(4){
+    background-color: var(--clr-yellow);
+}
+.container__flexColorPalette button:nth-child(5){
+    background-color:rgba(54, 69, 79, 1.0);
+}
+.container__alignmentStairs{
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    padding: .8rem 0;
+}
+#alignFlex .alignmentBtn{
+    width: 48%;
+    height: 2.5rem;
+    font-family: var(--font-body);
+    font-weight: 500;
+    background-color: var(--clr-bg);
+    border: var(--border-thick) solid black;
+}
+
+#flexBtnSubmit{
+    gap: .5rem;
+}
+#flexBtnSubmit button{
+    width: 100%;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--fs-md);
+    font-family: var(--font-body);
+    font-weight: 500;
+    gap: .5rem;
+    box-shadow: var(--shadow-md);
+    border: var(--border-medium) solid black;
+}
+#flexBtnSubmit #submitTangga{
+    background-color: var(--clr-yellow);
+    font-weight: 700;
+}
+
+
+.container__hasilStair{
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    background-color: var(--clr-white);
+    border: var(--border-medium) solid black;
+    box-shadow: var(--shadow-md);
+    padding: 1rem 0.5rem;
+}
+.container__flexBtnHasilStair{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hasilStaiBtn{
+    display: flex;
+    flex-direction: column;
+    padding: .8rem;
+    text-align: start;
+    border: var(--border-medium) solid black;
+    box-shadow: var(--shadow-md);
+
+}
+.hasilStaiBtn p{
+    font-size: var(--fs-xs);
+}
+.container__rumusAktif{
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+.contentRumus{
+    font-size: var(--fs-sm);
+    font-weight: 700;
+    color: black;
+}
+.container__tanggaJadi{
+    width: 100%;
+    min-height: 10rem;
+    border: var(--border-thick) dashed black;
+}
+.statusMaker{
+    min-width: 5rem;
+    max-width: 10rem;
+    border: var(--border-thick) solid  black;
+    box-shadow: var(--shadow-sm);
+    background-color: black;
+    font-size: var(--fs-base);
+    font-family: var(--font-body);
+    color: white;
+    padding: .3rem;
+}
